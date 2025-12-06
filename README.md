@@ -1,10 +1,10 @@
 <div align="center"> <h1> Hello There! <img align="center" src="assets/KenobiHelloThereCompressed.gif" height="50" >  </h1> </div>
 
-I am a Backend Developer with experience in JavaScript, Node.js, SQL, and NoSQL databases, and a passion for learning new technologies and skills. At BarAI company, I worked on the Mergify project, a Shopify app that helps shop owners and customers save on shipping costs by combining orders. I was responsible for refactoring old codes, fixing bugs, testing code, improving performance, and adding new features and integrations to the app.
+I am a versatile Software Engineer with experience in many languages, technologies, and databases, and a passion for learning newer tools and skills. At BarAI company, I worked on the Mergify project, a Shopify app that helps shop owners and customers save on shipping costs by combining orders. I was responsible for refactoring legacy code, fixing bugs, testing code, improving performance, and adding new features and integrations to the app.
 
-Currently, I am pursuing a Bachelor's Degree in Computer Science at York University, after transferring from Tehran South Azad University. I have been programming for more than 2 years and have learned various skills, languages, and technologies, such as Java, Python, C++, Git, Linux, Docker, APIs, Web Development, React.js, GraphQL, Postman, PostgreSQL, Redis, Documentation, Web Sockets, and Blockchain. I have also completed the CompTIA Network+ and A+ courses at the Tehran Institute of Technology. I am interested in Cyber Security, Machine Learning, and Game Development, and I have also worked with C# in Unity. 
+Currently, I am pursuing a Bachelor's Degree in Computer Science at York University, after transferring from Tehran South Azad University. I have been programming for more than 4 years and have learned various skills, languages, and technologies. I have completed the CompTIA Network+ and A+ courses at the Tehran Institute of Technology. I am interested in Software, Cyber Security, Machine Learning, and Game Development.
 
-I am proficient in English, and Persian, and know a bit of French, and have excellent verbal and written communication skills. I am eager to learn more, improve my skills, and contribute to innovative and impactful projects.
+I am proficient in English and Persian, and know a bit of French, and have excellent verbal and written communication skills. I am eager to learn more, improve my skills, and contribute to innovative and impactful projects.
 
 #
 
@@ -50,7 +50,7 @@ I am proficient in English, and Persian, and know a bit of French, and have exce
 
 <img height="24" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/java/java.png" alt="Java">
 
--   Languages ( Python / JavaScript / TypeScript / Java )
+-   Languages ( Python / JavaScript / TypeScript / Java / Rust)
 -   DataBase ( PostgreSQL / Redis / MySQL / MongoDB ) -- ORM ( Prisma )
 -   BackEnd ( Docker / Node.js / Express.js / Nest.js / Adonis.js )
 -   Documentation ( Swagger / Postman )
@@ -58,7 +58,7 @@ I am proficient in English, and Persian, and know a bit of French, and have exce
 
 #
 
-My Most Important Projects You Might Want To Take A Look At Are: 
+My most important projects you might want to take a look at are: 
 
 - <a href="https://github.com/Ali-Nategh/mytones_proj">MyTones:</a>  Node.js, Express, TypeScript, Redis, PostgreSQL, Prisma ORM, Rest API, Swagger Documentation
 
@@ -110,10 +110,10 @@ My Most Important Projects You Might Want To Take A Look At Are:
 
 <a href=#><img src="assets/contributions.svg"></a>
 
-
+<!-- 
 <p align="left"> 
   Visitors<br>
   <img src="https://profile-counter.glitch.me/ali-nategh/count.svg" />
 </p>
-
+ -->
 
