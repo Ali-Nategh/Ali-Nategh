@@ -1,119 +1,61 @@
-<div align="center"> <h1> Hello There! <img align="center" src="assets/KenobiHelloThereCompressed.gif" height="50" >  </h1> </div>
-
-I am a versatile Software Engineer with experience in many languages, technologies, and databases, and a passion for learning newer tools and skills. At BarAI company, I worked on the Mergify project, a Shopify app that helps shop owners and customers save on shipping costs by combining orders. I was responsible for refactoring legacy code, fixing bugs, testing code, improving performance, and adding new features and integrations to the app.
-
-Currently, I am pursuing a Bachelor's Degree in Computer Science at York University, after transferring from Tehran South Azad University. I have been programming for more than 4 years and have learned various skills, languages, and technologies. I have completed the CompTIA Network+ and A+ courses at the Tehran Institute of Technology. I am interested in Software, Cyber Security, Machine Learning, and Game Development.
-
-I am proficient in English and Persian, and know a bit of French, and have excellent verbal and written communication skills. I am eager to learn more, improve my skills, and contribute to innovative and impactful projects.
-
-#
-
-**Languages And Technologies:**
-
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/python.svg"><img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/python.svg" alt="Python" align=left width=24></picture>
-
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/javascript.svg"><img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/javascript.svg" alt="JavaScript" align=left width=24></picture>
-
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/typescript.svg"><img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/typescript.svg" alt="TypeScript" align=left width=24></picture>
-
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/linux.svg"><img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/linux.svg" alt="Linux" align=left width=24></picture>
-
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/git.svg"><img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/git.svg" alt="Git" align=left width=24></picture>
-
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/docker.svg"><img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/docker.svg" alt="Docker" align=left width=24></picture>
-
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/nodedotjs.svg"><img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/nodedotjs.svg" alt="Node" align=left width=24></picture>
-
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/nestjs.svg"><img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/nestjs.svg" alt="Nest" align=left width=24></picture>
-
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/express.svg"><img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/express.svg" alt="Express" align=left width=24></picture>
-
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/react.svg"><img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/react.svg" alt="React" align=left width=24></picture>
-
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/flask.svg"><img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/flask.svg" alt="Flask" align=left width=24></picture>
-
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/postgresql.svg"><img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/postgresql.svg" alt="PostgreSQL" align=left width=24></picture>
-
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/mysql.svg"><img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/mysql.svg" alt="MySQL" align=left width=24></picture>
-
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/mongodb.svg"><img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/mongodb.svg" alt="MongoDB" align=left width=24></picture>
-
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/redis.svg"><img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/redis.svg" alt="Redis" align=left width=24></picture>
-
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/prisma.svg"><img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/prisma.svg" alt="Prisma" align=left width=24></picture>
-
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/swagger.svg"><img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/swagger.svg" alt="Swagger" align=left width=24></picture>
-
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/firebase.svg"><img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/firebase.svg" alt="Firebase" align=left width=24></picture>
-
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/postman.svg"><img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/postman.svg" alt="Postman" align=left width=24></picture>
-
-<img height="24" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/java/java.png" alt="Java">
-
--   Languages ( Python / JavaScript / TypeScript / Java / Rust)
--   DataBase ( PostgreSQL / Redis / MySQL / MongoDB ) -- ORM ( Prisma )
--   BackEnd ( Docker / Node.js / Express.js / Nest.js / Adonis.js )
--   Documentation ( Swagger / Postman )
--   Other ( Git / Linux / React / Flask / FireBase / FastAPI / php )
-
-#
-
-My most important projects you might want to take a look at are: 
-
-- <a href="https://github.com/Ali-Nategh/mytones_proj">MyTones:</a>  Node.js, Express, TypeScript, Redis, PostgreSQL, Prisma ORM, Rest API, Swagger Documentation
-
-- <a href="https://github.com/Ali-Nategh/adonis_api_proj">AdonisJsBlog:</a>  Adonis.js, CRUD, MySql, LucidORM, Authentication, Validation, Image Upload/Download
-
-- <a href="https://github.com/Ali-Nategh/react_practice_project_3">MemeGenerator:</a> React, TypeScript
-<a href="https://ali-nategh-meme-generator.netlify.app/">(Preview)</a>
-
-- <a href="https://github.com/Ali-Nategh/python_youtube_scraper_selenium">YoutubeScraper:</a> Python, Selenium
-
-- <a href="https://github.com/Ali-Nategh/python-oop-library-proj">BookLibraryApp:</a> Python, OOP
-
-- <a href="https://github.com/Ali-Nategh/java_oop_library_proj">BookLibraryApp:</a> Java, OOP, DesignPattern
-
-- <a href="https://github.com/Ali-Nategh/odin_landing_page">LandingPage:</a> HTML, CSS, FlexBox 
-<a href="https://ali-nategh.github.io/odin_landing_page/">(Preview)</a>
-
-- <a href="https://github.com/Ali-Nategh/odin_rock_paper_scissors">RockPaperScisors:</a> JavaScript, HTML, CSS 
-<a href="https://ali-nategh.github.io/odin_rock_paper_scissors/">(Preview)</a>
-
-#
-
-**Contact Me:**
-
-<a href="mailto:AliNategh005@gmail.com">![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)</a>
-<a href="https://www.linkedin.com/in/alinategh">![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)</a>
-
-<!-- ![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white) -->
-
-#
-
-<!-- 
-<div style="display: flex;">
-  <img alt="JavaScript" src="https://img.shields.io/badge/javascript%20-%23323330.svg?&style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"/>
-  <img alt="Python" src="https://img.shields.io/badge/python%20-%2314354C.svg?&style=for-the-badge&logo=python&logoColor=white"/>
-  <img alt="Java" src="https://img.shields.io/badge/java-%23ED8B00.svg?&style=for-the-badge&logo=java&logoColor=white"/>
-  <img alt="Git" src="https://img.shields.io/badge/git%20-%23F05033.svg?&style=for-the-badge&logo=git&logoColor=white"/>
-  <img alt="Postgres" src ="https://img.shields.io/badge/postgres-%23316192.svg?&style=for-the-badge&logo=postgresql&logoColor=white"/>
+<div align="center">
+  <h1>Hello There! <img align="center" src="assets/KenobiHelloThereCompressed.gif" height="50"></h1>
+  <p><b>Software Engineer · Backend & Full-Stack · Toronto, ON</b></p>
+  <a href="https://alinategh.com"><img src="https://img.shields.io/badge/Portfolio-alinategh.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/alinategh"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:AliNategh.Pro@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </div>
- -->
-
-<!-- 
-![NAME's github stats](https://github-readme-stats.vercel.app/api?username=Ali-Nategh&show_icons=true&theme=gotham)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Ali-Nategh&theme=gotham&layout=compact)](https://github.com/Ali-Nategh)
- -->
 
 <br>
 
+I'm a software engineer with professional experience building and running a production SaaS app, and a recent **Bachelor of Computer Science graduate from York University (2026)**. I've been writing software for 4+ years, and I enjoy backend work most: APIs, databases, job queues, and the infrastructure that keeps it all running.
 
-<a href=#><img src="assets/contributions.svg"></a>
+### 💼 Experience
 
-<!-- 
-<p align="left"> 
-  Visitors<br>
-  <img src="https://profile-counter.glitch.me/ali-nategh/count.svg" />
+**Software Engineer, BarAI** · *Mar 2023 – Apr 2025*
+Worked on [Mergify](https://apps.shopify.com/bestapper-mergify), a Shopify-integrated SaaS app that automatically merges orders to save on shipping.
+
+- Cut Shopify data fetch time by **30%** by moving 16+ functions from Shopify's REST API to GraphQL
+- Built a fault-tolerant **undo-merge** feature that restores original orders safely, contributing to the app's **4.6/5** App Store rating
+- Implemented **BullMQ** job queues handling 100+ concurrent webhook-driven jobs without race conditions or duplicates
+- Migrated services to **AWS** (EC2, S3, ELB), and handled on-call support, incident analysis and bug fixes after launch
+- Wrote 1,900+ lines of documentation covering API endpoints, database schemas and system architecture
+
+### 🚀 Featured Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**MyTones**](https://github.com/Ali-Nategh/mytones_proj) | Music-streaming backend: 25+ REST endpoints built without a framework, with JWT auth, role-based access, caching, Swagger docs and a GitHub Actions CI/CD pipeline | TypeScript, Node.js, PostgreSQL, Prisma, Redis, Docker |
+| [**alinategh.com**](https://github.com/Ali-Nategh/alinategh.com) | My portfolio site, self-hosted on my own Oracle Cloud server behind an nginx reverse proxy with HTTPS | Docker, nginx, Linux |
+| **ZibaEats** *(in progress)* | Homemade-food delivery e-commerce backend using Vertical Slice Architecture and CQRS | C#, .NET Minimal APIs, EF Core, SQL Server |
+| **MarketMate** 🥉 | AI chatbot that helps people price and negotiate marketplace listings. Won 3rd place at NSBE Hacks "Hack The City" while I led a team of four | JavaScript, Cohere AI |
+| **3D Rendering Engine** | Rendering pipeline with Phong lighting, handling 1,000+ polygons at 60 FPS | JavaScript, WebGL |
+| **OS Simulation** | CPU scheduling and virtual memory simulator comparing 4 algorithms across 100+ processes | C |
+| [**AdonisJsBlog**](https://github.com/Ali-Nategh/adonis_api_proj) | Blog API with auth, validation and image upload/download | Adonis.js, MySQL, Lucid ORM |
+
+### 🛠️ Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,nestjs,graphql,cs,dotnet,py,java,c&perline=11" alt="Languages and frameworks">
+  <br>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,prisma,docker,nginx,aws,linux,bash,git,gitlab,githubactions,react&perline=14" alt="Databases, DevOps and tools">
 </p>
- -->
 
+- **Languages:** TypeScript, JavaScript, C#, Python, Java, C, SQL, Bash
+- **Backend:** Node.js, Express, NestJS, .NET Minimal APIs, REST, GraphQL, BullMQ, Webhooks, Swagger
+- **Data:** MongoDB, PostgreSQL, SQL Server, MySQL, Redis, Prisma, Entity Framework Core
+- **Cloud & DevOps:** AWS (EC2, S3, ELB), Docker, nginx, Linux, Git, GitLab, GitHub Actions
+- **Testing & Practices:** Mocha, Chai, unit testing, Agile, code reviews, SOLID, design patterns
+- **Certifications:** CompTIA A+, CompTIA Network+
+
+### 🌱 Right now
+
+- Building **ZibaEats** to go deeper on .NET, EF Core and clean architecture
+- Planning an open-source **OINP points calculator** for people applying to Ontario's immigration program
+- Looking for **software engineering roles in the Greater Toronto Area**. If you're hiring, I'd love to chat!
+
+Outside of code, I'm a music producer and multi-instrumentalist, and I perform with a dance studio here in Toronto.
+
+<br>
+
+<a href="#"><img src="assets/contributions.svg" alt="Contribution graph"></a>
